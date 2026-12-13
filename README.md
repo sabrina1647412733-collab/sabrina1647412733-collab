@@ -33,6 +33,7 @@
 | [PATHOS](https://github.com/sabrina1647412733-collab/PATHOS) | 医学 AI 传染病监测、多模型回测与显微仿真工作台 |
 | [genesis](https://github.com/sabrina1647412733-collab/genesis) | 生物计算平台 |
 | [HelixCodec](https://github.com/sabrina1647412733-collab/HelixCodec) | DNA 分子信息存储编解码与纠错仿真 |
+| [NOVA](https://github.com/sabrina1647412733-collab/nova) | 个人 AI 助理系统，接入 AI API 分析多平台信息与自动化任务 |
 
 ## 🏆 经历与荣誉
 
